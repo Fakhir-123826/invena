@@ -34008,7 +34008,7 @@ header.header-transparent.in-full-screen .action-area .menu-btn {
     scroll-snap-align: none
 }
 
-.swiper-css-mode.swiper-centered>.swiper-wrapper:before {
+.swiper-css-mode.swiper-centered>.swiper-wrapper::before {
     content: "";
     flex-shrink: 0;
     order: 9999
@@ -34030,7 +34030,7 @@ header.header-transparent.in-full-screen .action-area .menu-btn {
 .swiper-css-mode.swiper-centered.swiper-vertical>.swiper-wrapper>.swiper-slide:first-child {
     margin-block-start:var(--swiper-centered-offset-before)}
 
-.swiper-css-mode.swiper-centered.swiper-vertical>.swiper-wrapper: before {
+.swiper-css-mode.swiper-centered.swiper-vertical>.swiper-wrapper::before {
     width:100%;
     min-width: 1px;
     height: var(--swiper-centered-offset-after)
